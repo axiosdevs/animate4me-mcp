@@ -183,6 +183,11 @@ npm test                         # without a key: expects a clean 401 message
 A4M_API_KEY=a4m_... npm test     # with a key: lists the tools and calls the free get_account
 ```
 
+## Guides
+
+- [Animate your game assets from Claude Code or Cursor with an MCP server](https://gist.github.com/axiosdevs/6e55db289a5be29c1f5e0ab29b06d1e1)
+- [How to turn a PNG into a Spine 4.2 animation and load it in PixiJS, Unity and Godot](https://gist.github.com/axiosdevs/7256932664d8fe376ef8e933d1e07fa9)
+
 ## Links
 
 - Animate4Me: https://animate4me.com
