@@ -1,0 +1,45 @@
+{
+  "name": "animate4me-mcp",
+  "version": "0.1.0",
+  "description": "Local stdio MCP server for Animate4Me: turn a PNG or a prompt into a Spine 4.2 animation from Claude Code, Cursor, VS Code or Claude Desktop. Proxies to the hosted server at https://animate4me.com/mcp.",
+  "type": "module",
+  "bin": {
+    "animate4me-mcp": "bin/animate4me-mcp.js"
+  },
+  "files": [
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node bin/animate4me-mcp.js",
+    "test": "node test/smoke.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "spine",
+    "spine2d",
+    "animation",
+    "gamedev",
+    "pixijs",
+    "unity",
+    "godot"
+  ],
+  "homepage": "https://animate4me.com/api.html#mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/axiosdevs/animate4me-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/axiosdevs/animate4me-mcp/issues"
+  },
+  "author": "Animate4Me team <contact@animate4me.com>",
+  "license": "MIT"
+}
