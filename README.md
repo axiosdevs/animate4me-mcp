@@ -45,15 +45,15 @@ export A4M_API_KEY=a4m_your_key_here
 You need Node.js 18 or newer. The server runs straight from GitHub with `npx` (no npm package to install):
 
 ```bash
-A4M_API_KEY=a4m_your_key_here npx -y github:axiosdevs/animate4me-mcp
+A4M_API_KEY=a4m_your_key_here npx -y --allow-git=all github:axiosdevs/animate4me-mcp
 ```
 
-It speaks MCP over stdin/stdout, so on its own it just waits; add it to your client as below.
+It speaks MCP over stdin/stdout, so on its own it just waits; add it to your client as below. `--allow-git=all` is needed on npm 12 and newer, which refuse packages from git by default; older npm versions ignore it with a warning.
 
 ### Claude Code
 
 ```bash
-claude mcp add animate4me -e A4M_API_KEY=a4m_your_key_here -- npx -y github:axiosdevs/animate4me-mcp
+claude mcp add animate4me -e A4M_API_KEY=a4m_your_key_here -- npx -y --allow-git=all github:axiosdevs/animate4me-mcp
 ```
 
 Add `--scope user` to use it in every project. Check it with `claude mcp list` or `/mcp`.
@@ -67,7 +67,7 @@ Add `--scope user` to use it in every project. Check it with `claude mcp list` o
   "mcpServers": {
     "animate4me": {
       "command": "npx",
-      "args": ["-y", "github:axiosdevs/animate4me-mcp"],
+      "args": ["-y", "--allow-git=all", "github:axiosdevs/animate4me-mcp"],
       "env": { "A4M_API_KEY": "${env:A4M_API_KEY}" }
     }
   }
@@ -84,7 +84,7 @@ Add `--scope user` to use it in every project. Check it with `claude mcp list` o
     "animate4me": {
       "type": "stdio",
       "command": "npx",
-      "args": ["-y", "github:axiosdevs/animate4me-mcp"],
+      "args": ["-y", "--allow-git=all", "github:axiosdevs/animate4me-mcp"],
       "env": { "A4M_API_KEY": "${env:A4M_API_KEY}" }
     }
   }
@@ -100,7 +100,7 @@ Add `--scope user` to use it in every project. Check it with `claude mcp list` o
   "mcpServers": {
     "animate4me": {
       "command": "npx",
-      "args": ["-y", "github:axiosdevs/animate4me-mcp"],
+      "args": ["-y", "--allow-git=all", "github:axiosdevs/animate4me-mcp"],
       "env": { "A4M_API_KEY": "a4m_your_key_here" }
     }
   }
