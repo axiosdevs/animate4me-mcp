@@ -6,7 +6,7 @@ A small, open-source (MIT) **local stdio MCP server** for [Animate4Me](https://a
 
 It forwards every tool call to the hosted Animate4Me MCP server at `https://animate4me.com/mcp` and adds your API key from an environment variable. Use it when your MCP client only starts local (stdio) servers, or when you want the key in your environment instead of in a config file.
 
-> **Requires a paid Animate4Me plan with API access (Studio or Pro).** There is no free tier. Jobs cost the same tokens as in the web app. See [pricing](https://animate4me.com/pricing.html).
+> **This bridge uses an API key, which needs the Studio or Pro plan.** No key? Connect the hosted server `https://animate4me.com/mcp` by sign-in instead: connecting needs no plan, and making animations needs a paid plan (Indie, Studio or Pro). Jobs cost the same tokens as in the web app. See [pricing](https://animate4me.com/pricing.html).
 
 Then you can ask your assistant, for example:
 
