@@ -1,5 +1,7 @@
 # animate4me-mcp
 
+Listed in the Claude connector directory: https://claude.ai/directory/connectors/animate4me
+
 A small, open-source (MIT) **local stdio MCP server** for [Animate4Me](https://animate4me.com): turn a game symbol, object or character picture into a ready **Spine 4.2 animation** (`skeleton.json` + `skeleton.atlas` + PNG pages in one ZIP) from your AI coding assistant.
 
 It forwards every tool call to the hosted Animate4Me MCP server at `https://animate4me.com/mcp` and adds your API key from an environment variable. Use it when your MCP client only starts local (stdio) servers, or when you want the key in your environment instead of in a config file.
